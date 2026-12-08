@@ -19,7 +19,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .hphone:hover{background:#0a5fc4}
 .burger{display:none;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
 .burger span{display:block;height:3px;background:#fff;margin:5px 0}
-.drawer{background:var(--ink);padding:0 20px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .34s ease,padding .34s ease,visibility 0s linear .34s}
+.drawer{position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:0 20px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .34s ease,padding .34s ease,visibility 0s linear .34s}
 .drawer.open{max-height:720px;visibility:visible;padding:10px 20px 18px;transition:max-height .34s ease,padding .34s ease}
 .drawer nav{display:flex;flex-direction:column}
 .drawer a{color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:20px;letter-spacing:.05em;text-transform:uppercase;padding:13px 4px;border-bottom:1px solid var(--line);min-height:44px}
@@ -43,11 +43,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .samples-note{text-align:center;color:#5b6570;font-size:14.5px;margin-top:12px}
 .samples-note.light{color:#9fb0c3}
 .catgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 22px;margin-top:44px}
-.catcard{position:relative;padding-bottom:24px;display:block;text-decoration:none;color:inherit}
+.catcard{position:relative;padding-bottom:42px;display:block;text-decoration:none;color:inherit}
 .catimg{position:relative;border-radius:4px;overflow:hidden}
 .catimg img{width:100%;height:250px;object-fit:cover;transition:transform .45s ease}
 .catcard:hover .catimg img{transform:scale(1.05)}
-.catcap{position:absolute;left:0;right:0;bottom:26px;text-align:center;color:#fff;background:#05070a;padding:12px 10px 14px}
+.catcap{position:absolute;left:0;right:0;bottom:0;text-align:center;color:#fff;background:#05070a;padding:12px 10px 14px}
 .catcap h3{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:700;text-transform:uppercase;font-size:36px;line-height:1}
 .catcap p{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.08em;font-size:16.5px}
 .viewbtn{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:#fff;color:#0b0e13;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:18px;padding:13px 26px;border-radius:5px;white-space:nowrap;min-height:44px}
@@ -73,8 +73,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .sw{width:52px;height:52px;background:var(--blue);display:block}
 .sw.mesh{background:#0b6fe0 repeating-conic-gradient(#095cb8 0 12%,#0b6fe0 12% 24%)}
 .sw.tex{background:#0a4f9e}
-.swlabels{display:flex;gap:10px;justify-content:center}
-.swlabels li{width:52px;font-size:13.5px;text-align:center;padding-top:6px}
+.swunit{display:flex;flex-direction:column;align-items:center;gap:6px}
+.swlab{font-size:13.5px;text-align:center;line-height:1.3}
 .fontline{display:flex;gap:22px;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:24px;text-transform:uppercase}
 .fontline .blue{color:var(--blue)}
 .bignums{display:flex;gap:26px;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:64px;line-height:1;margin-top:4px}
@@ -173,3 +173,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .ord-grid.single{grid-template-columns:minmax(0,680px);justify-content:center}
 .mp-rows{margin-top:0;border-top:0}
 .sf-left .sf-ask{margin-top:18px}
+
+/* Part B mobile fix round (Chat 4 audit): 44px tap heights on phone widths
+   (footer nav links; sport pages' Ask on WhatsApp) - tap area only. */
+@media(max-width:1020px){
+ .fnav a{display:inline-flex;align-items:center;min-height:44px}
+ .sf-ask .sr-link{display:inline-flex;align-items:center;min-height:44px}
+}
