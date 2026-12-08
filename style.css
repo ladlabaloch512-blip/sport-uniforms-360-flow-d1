@@ -165,3 +165,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .sizetable{min-width:0}
  .sizetable th,.sizetable td{padding:9px 8px}
 }
+
+/* Multi-page structure (Part A conversion): ordering page carries the quote
+   form alone (the full FAQ lives on faq.html), centred at its pictured width;
+   the sports overview rows open the page, so their single-page top offset and
+   rule (which separated them from the featured section) are removed. */
+.ord-grid.single{grid-template-columns:minmax(0,680px);justify-content:center}
+.mp-rows{margin-top:0;border-top:0}
+.sf-left .sf-ask{margin-top:18px}
