@@ -180,3 +180,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .fnav a{display:inline-flex;align-items:center;min-height:44px}
  .sf-ask .sr-link{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* Home extension (Snow's order): link-through rows and teaser text under
+   the pictured hero and sports strip, in this design's own button and
+   link styles (the white button is the catalogue VIEW SAMPLES button,
+   static; the light link is the textlink pattern in white for dark
+   grounds). */
+.hm-more{text-align:center;margin-top:36px}
+.hm-more.left{text-align:left;margin-top:18px}
+.hm-more.tight{margin-top:0}
+.hm-btn{display:inline-block;background:#fff;color:#0b0e13;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:18px;padding:13px 26px;border-radius:5px;min-height:44px}
+.hm-btn:hover{background:var(--blue);color:#fff}
+.hm-linklight{color:#fff;font-weight:700;text-decoration:none;border-bottom:3px solid var(--blue);padding:8px 2px;display:inline-block;min-height:44px}
+.hm-linklight:hover{color:var(--bright)}
+.hm-p{max-width:62ch;margin-bottom:14px}
